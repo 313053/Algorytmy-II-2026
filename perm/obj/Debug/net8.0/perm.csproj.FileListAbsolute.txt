@@ -1,0 +1,14 @@
+C:\Users\wikto\Documents\Programowanie\algorytmy-II-zadania\perm\obj\Debug\net8.0\perm.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\wikto\Documents\Programowanie\algorytmy-II-zadania\perm\obj\Debug\net8.0\perm.AssemblyInfoInputs.cache
+C:\Users\wikto\Documents\Programowanie\algorytmy-II-zadania\perm\obj\Debug\net8.0\perm.AssemblyInfo.cs
+C:\Users\wikto\Documents\Programowanie\algorytmy-II-zadania\perm\obj\Debug\net8.0\perm.csproj.CoreCompileInputs.cache
+C:\Users\wikto\Documents\Programowanie\algorytmy-II-zadania\perm\bin\Debug\net8.0\perm.exe
+C:\Users\wikto\Documents\Programowanie\algorytmy-II-zadania\perm\bin\Debug\net8.0\perm.deps.json
+C:\Users\wikto\Documents\Programowanie\algorytmy-II-zadania\perm\bin\Debug\net8.0\perm.runtimeconfig.json
+C:\Users\wikto\Documents\Programowanie\algorytmy-II-zadania\perm\bin\Debug\net8.0\perm.dll
+C:\Users\wikto\Documents\Programowanie\algorytmy-II-zadania\perm\bin\Debug\net8.0\perm.pdb
+C:\Users\wikto\Documents\Programowanie\algorytmy-II-zadania\perm\obj\Debug\net8.0\perm.dll
+C:\Users\wikto\Documents\Programowanie\algorytmy-II-zadania\perm\obj\Debug\net8.0\refint\perm.dll
+C:\Users\wikto\Documents\Programowanie\algorytmy-II-zadania\perm\obj\Debug\net8.0\perm.pdb
+C:\Users\wikto\Documents\Programowanie\algorytmy-II-zadania\perm\obj\Debug\net8.0\perm.genruntimeconfig.cache
+C:\Users\wikto\Documents\Programowanie\algorytmy-II-zadania\perm\obj\Debug\net8.0\ref\perm.dll

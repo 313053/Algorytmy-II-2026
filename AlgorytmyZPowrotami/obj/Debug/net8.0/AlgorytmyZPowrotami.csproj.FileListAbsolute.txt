@@ -1,0 +1,14 @@
+C:\Users\wikto\Documents\Algorytmy_II\AlgorytmyZPowrotami\bin\Debug\net8.0\AlgorytmyZPowrotami.exe
+C:\Users\wikto\Documents\Algorytmy_II\AlgorytmyZPowrotami\bin\Debug\net8.0\AlgorytmyZPowrotami.deps.json
+C:\Users\wikto\Documents\Algorytmy_II\AlgorytmyZPowrotami\bin\Debug\net8.0\AlgorytmyZPowrotami.runtimeconfig.json
+C:\Users\wikto\Documents\Algorytmy_II\AlgorytmyZPowrotami\bin\Debug\net8.0\AlgorytmyZPowrotami.dll
+C:\Users\wikto\Documents\Algorytmy_II\AlgorytmyZPowrotami\bin\Debug\net8.0\AlgorytmyZPowrotami.pdb
+C:\Users\wikto\Documents\Algorytmy_II\AlgorytmyZPowrotami\obj\Debug\net8.0\AlgorytmyZPowrotami.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\wikto\Documents\Algorytmy_II\AlgorytmyZPowrotami\obj\Debug\net8.0\AlgorytmyZPowrotami.AssemblyInfoInputs.cache
+C:\Users\wikto\Documents\Algorytmy_II\AlgorytmyZPowrotami\obj\Debug\net8.0\AlgorytmyZPowrotami.AssemblyInfo.cs
+C:\Users\wikto\Documents\Algorytmy_II\AlgorytmyZPowrotami\obj\Debug\net8.0\AlgorytmyZPowrotami.csproj.CoreCompileInputs.cache
+C:\Users\wikto\Documents\Algorytmy_II\AlgorytmyZPowrotami\obj\Debug\net8.0\AlgorytmyZPowrotami.dll
+C:\Users\wikto\Documents\Algorytmy_II\AlgorytmyZPowrotami\obj\Debug\net8.0\refint\AlgorytmyZPowrotami.dll
+C:\Users\wikto\Documents\Algorytmy_II\AlgorytmyZPowrotami\obj\Debug\net8.0\AlgorytmyZPowrotami.pdb
+C:\Users\wikto\Documents\Algorytmy_II\AlgorytmyZPowrotami\obj\Debug\net8.0\AlgorytmyZPowrotami.genruntimeconfig.cache
+C:\Users\wikto\Documents\Algorytmy_II\AlgorytmyZPowrotami\obj\Debug\net8.0\ref\AlgorytmyZPowrotami.dll
